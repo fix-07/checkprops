@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --bg: #0b0f1a;
+  --bg-soft: #121729;
+  --surface: #161d33;
+  --surface-hover: #1c2440;
+  --border: #262f4d;
+  --text: #f1f3fb;
+  --text-muted: #9aa4c7;
+  --accent: #6c8cff;
+  --accent-2: #b26cff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background:
+    radial-gradient(circle at 15% 0%, rgba(108, 140, 255, 0.16), transparent 45%),
+    radial-gradient(circle at 85% 20%, rgba(178, 108, 255, 0.14), transparent 40%),
+    var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
